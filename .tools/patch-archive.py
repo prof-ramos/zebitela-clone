@@ -25,6 +25,16 @@ VIDEOS = {
     "qCzS4Mo9Pn4": (459, 344),
 }
 
+DRIVE_ORIGINALS = {
+    "MLPp4gXUY3o": "1Iv4TvKrtbE8nM2NCKjl686feRWsCySeM",
+    "u0CRAavN4EI": "16R3VSjTpUHvTDIitPxdTjIR7CTXYsNbd",
+    "YUtoL-IDUlk": "1emEeJ6QtnI_dRWKTQis2gilX2pxE_nxX",
+    "DVnhSVI04OQ": "1XzIA2Q1Mg28X-iQtyRag7BDsUWL_-oxm",
+    "lP_zxZSIo2U": "18ypE3pO7Bpch1Pih10yFBhWPXg0qzXkN",
+    "qCzS4Mo9Pn4": "1mJeQ4FQhx2qIObok5HKtliwTqgUA3IWV",
+}
+
+
 DEAD_VIDEOS = {
     "tEjdnTMuIw0": (480, 270),
 }
@@ -47,7 +57,9 @@ def video_block(vid, rel, w, h):
         '<p style="font-size:11px;color:#666;margin:4px 0 0;">'
         "Vídeo arquivado neste site. "
         f'<a href="https://www.youtube.com/watch?v={vid}" rel="noopener">'
-        "Ver o original no YouTube</a></p>"
+        "Ver o original no YouTube</a> · "
+        f'<a href="https://drive.google.com/file/d/{DRIVE_ORIGINALS[vid]}/view?usp=drivesdk" rel="noopener">'
+        "Cópia original no Google Drive</a></p>"
         "</div>"
     )
 

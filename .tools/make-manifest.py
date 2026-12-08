@@ -98,6 +98,9 @@ def main():
                "`videos/`. Os dois vídeos indisponíveis saíram do YouTube antes "
                "do arquivamento e não foram encontrados no Internet Archive; "
                "o post que os usava aponta para o endereço original.\n")
+    out.append("As cópias originais sem recompressão, os metadados, os pôsteres e "
+               "o ZIP de preservação estão na [pasta pública do Google Drive](https://drive.google.com/drive/folders/17oDDJu5UvVlsRhRhrGuP4vN_U1glPVcc). "
+               "Os hashes completos dos originais estão em `originais/SHA256SUMS` na pasta.\n")
     out.append("## Imagens e mídia\n")
     out.append(f"**{len(assets)} arquivos**, {human(total)} no total.\n")
     out.append("| Arquivo | Tamanho | SHA-256 |")

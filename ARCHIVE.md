@@ -36,6 +36,8 @@ Total: **12 postagens**, que é o número completo de publicações do blog orig
 
 Os vídeos arquivados são reproduzidos pelo próprio site, em `videos/`. Os dois vídeos indisponíveis saíram do YouTube antes do arquivamento e não foram encontrados no Internet Archive; o post que os usava aponta para o endereço original.
 
+As cópias originais sem recompressão, os metadados, os pôsteres e o ZIP de preservação estão na [pasta pública do Google Drive](https://drive.google.com/drive/folders/17oDDJu5UvVlsRhRhrGuP4vN_U1glPVcc). Os hashes completos dos originais estão em `originais/SHA256SUMS` na pasta.
+
 ## Imagens e mídia
 
 **31 arquivos**, 180.1 MB no total.

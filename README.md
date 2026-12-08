@@ -48,6 +48,6 @@ Abrir os arquivos direto pelo `file://` também funciona, mas o servidor local r
 - Os players do YouTube foram trocados por `<video>` apontando para as cópias em `videos/`, com link para o vídeo original.
 - As imagens que vinham de outros sites (fundo do tema, foto da postagem sobre a Doação de Constantino) foram baixadas para `assets/`.
 - Foram removidos apenas elementos que não funcionam fora do Blogger: barra de navegação, botões de compartilhamento, link de edição e o bloco de anúncios. O gadget de seguidores virou uma lista estática.
-- Os vídeos em `videos/` são versões recomprimidas em H.264 (compatíveis com qualquer navegador). Os metadados originais do YouTube (`*.info.json`) e os pôsteres (`*.jpg`) ficam ao lado deles. Os arquivos de vídeo originais, sem recompressão, ficam fora do repositório, como cópia-mestra.
+- Os vídeos em `videos/` são versões recomprimidas em H.264 (compatíveis com qualquer navegador). Os metadados originais do YouTube (`*.info.json`) e os pôsteres (`*.jpg`) ficam ao lado deles. Os arquivos de vídeo originais, sem recompressão, estão na [pasta pública de preservação no Google Drive](https://drive.google.com/drive/folders/17oDDJu5UvVlsRhRhrGuP4vN_U1glPVcc), junto aos metadados, pôsteres, hashes e um ZIP para download. Uma cópia local também é mantida fora do Git.
 
 *Em memória do meu avô.*
